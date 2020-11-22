@@ -1,7 +1,5 @@
 <center>  
 
-## 蚂蚁财富 VS 天天基金: 竞品分析报告  
-
 <img src="media/cpa/mayi-tiantian-fund-logo.png" alt="mayi-tiantian-fund-logo" width=324>  
 
 </center>
