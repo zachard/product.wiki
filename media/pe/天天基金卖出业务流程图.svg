@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="177 112 560 946" width="560" height="946">
+  <defs>
+    <font-face font-family="PingFang SC" font-size="16" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.16 
+    <dc:date>2020-11-12 10:30:06 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" stroke-dasharray="none" fill-opacity="1" fill="none" stroke="none" stroke-opacity="1">
+    <title>Canvas 1</title>
+    <rect fill="white" x="177" y="112" width="560" height="946"/>
+    <g id="Canvas_1: Layer 1">
+      <title>Layer 1</title>
+      <g id="Graphic_3">
+        <path d="M 227.975 113 L 302.525 113 C 311.3432 113 318.5 121.064 318.5 131 C 318.5 140.936 311.3432 149 302.525 149 L 227.975 149 C 219.1568 149 212 140.936 212 131 C 212 121.064 219.1568 113 227.975 113 Z" fill="white"/>
+        <path d="M 227.975 113 L 302.525 113 C 311.3432 113 318.5 121.064 318.5 131 C 318.5 140.936 311.3432 149 302.525 149 L 227.975 149 C 219.1568 149 212 140.936 212 131 C 212 121.064 219.1568 113 227.975 113 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(227.65 120)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="21.599998" y="17">开始</tspan>
+        </text>
+      </g>
+      <g id="Graphic_4">
+        <rect x="177.75" y="183" width="175" height="36" fill="white"/>
+        <rect x="177.75" y="183" width="175" height="36" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(182.75 190)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="10.5" y="17">选择需要卖出的基金</tspan>
+        </text>
+      </g>
+      <g id="Graphic_5">
+        <rect x="177.75" y="253" width="175" height="36" fill="white"/>
+        <rect x="177.75" y="253" width="175" height="36" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(182.75 260)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="18.5" y="17">选择卖出到账方式</tspan>
+        </text>
+      </g>
+      <g id="Line_6">
+        <line x1="265.25" y1="149" x2="265.25" y2="173.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_7">
+        <line x1="265.25" y1="219" x2="265.25" y2="243.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_8">
+        <rect x="177.75" y="323" width="175" height="36" fill="white"/>
+        <rect x="177.75" y="323" width="175" height="36" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(182.75 330)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="34.5" y="17">输入卖出份额</tspan>
+        </text>
+      </g>
+      <g id="Line_9">
+        <line x1="265.25" y1="289" x2="265.25" y2="313.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_10">
+        <path d="M 265.25 393 L 352.75 436.75 L 265.25 480.5 L 177.75 436.75 Z" fill="white"/>
+        <path d="M 265.25 393 L 352.75 436.75 L 265.25 480.5 L 177.75 436.75 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(206.375 413.875)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="4.625" y="17">卖出份额是否低</tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="4.625" y="39">于最小卖出份额</tspan>
+        </text>
+      </g>
+      <g id="Line_11">
+        <line x1="265.25" y1="359" x2="265.25" y2="383.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_12">
+        <rect x="428" y="410.375" width="207" height="52.75" fill="white"/>
+        <rect x="428" y="410.375" width="207" height="52.75" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(433 414.75)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x=".948" y="17">提示: 部分卖出时, 卖出份额</tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="13.22" y="39">不低于[minSellShare]份</tspan>
+        </text>
+      </g>
+      <g id="Line_13">
+        <line x1="352.75" y1="436.75" x2="418.1" y2="436.75" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_14">
+        <path d="M 531.5 410.375 L 531.5 400.375 L 532 341.5 L 367.65 341 L 362.65 341" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_15">
+        <text transform="translate(357.75 410.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="0" y="17">是</tspan>
+        </text>
+      </g>
+      <g id="Graphic_16">
+        <text transform="translate(388.668 468.125)" fill="#ff2600">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="#ff2600" x="2.664" y="17">注: [minSellShare]为基金最小卖出份额, </tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="#ff2600" x="50.056" y="39">千分位展示, 保留两位小数</tspan>
+        </text>
+      </g>
+      <g id="Graphic_17">
+        <path d="M 265.25 533 L 352.75 576.75 L 265.25 620.5 L 177.75 576.75 Z" fill="white"/>
+        <path d="M 265.25 533 L 352.75 576.75 L 265.25 620.5 L 177.75 576.75 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(206.375 553.875)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="4.625" y="17">卖出份额是否大</tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="20.625" y="39">于可用份额</tspan>
+        </text>
+      </g>
+      <g id="Line_19">
+        <line x1="265.25" y1="480.5" x2="265.25" y2="523.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_20">
+        <rect x="428" y="550.375" width="207" height="52.75" fill="white"/>
+        <rect x="428" y="550.375" width="207" height="52.75" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(433 554.75)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="21.724" y="17">提示: 卖出份额不大于</tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="31.628" y="39">[availableShare]份</tspan>
+        </text>
+      </g>
+      <g id="Line_21">
+        <line x1="352.75" y1="576.75" x2="418.1" y2="576.75" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_22">
+        <text transform="translate(383.076 608.125)" fill="#ff2600">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="#ff2600" x="2.664" y="17">注: [availableShare]为基金持有可用份额, </tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="#ff2600" x="55.648" y="39">千分位展示, 保留两位小数</tspan>
+        </text>
+      </g>
+      <g id="Graphic_23">
+        <text transform="translate(271.5 490.125)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="0" y="17">否</tspan>
+        </text>
+      </g>
+      <g id="Line_24">
+        <path d="M 635 576.75 L 645 576.75 L 734.3008 576.65625 L 736 576.65625 L 736 341.5 L 532 341.5" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_25">
+        <text transform="translate(357.75 549)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="0" y="17">是</tspan>
+        </text>
+      </g>
+      <g id="Graphic_26">
+        <rect x="177.75" y="665" width="175" height="36" fill="white"/>
+        <rect x="177.75" y="665" width="175" height="36" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(182.75 672)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="34.5" y="17">输入交易密码</tspan>
+        </text>
+      </g>
+      <g id="Line_27">
+        <line x1="265.25" y1="620.5" x2="265.25" y2="655.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_28">
+        <path d="M 265.25 745.5 L 352.75 780 L 265.25 814.5 L 177.75 780 Z" fill="white"/>
+        <path d="M 265.25 745.5 L 352.75 780 L 265.25 814.5 L 177.75 780 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(206.375 757.31)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="28.625" y="17">交易密码</tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="28.625" y="39">是否正确</tspan>
+        </text>
+      </g>
+      <g id="Line_29">
+        <line x1="265.25" y1="701" x2="265.25" y2="735.6" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_30">
+        <text transform="translate(271.5 625.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="0" y="17">否</tspan>
+        </text>
+      </g>
+      <g id="Graphic_31">
+        <rect x="428" y="762" width="207" height="36" fill="white"/>
+        <rect x="428" y="762" width="207" height="36" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(433 769)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="29.724" y="17">提示: 交易密码错误</tspan>
+        </text>
+      </g>
+      <g id="Line_32">
+        <line x1="352.75" y1="780" x2="418.1" y2="780" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_34">
+        <text transform="translate(357.75 752.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="0" y="17">否</tspan>
+        </text>
+      </g>
+      <g id="Graphic_35">
+        <rect x="177.75" y="860" width="175" height="36" fill="white"/>
+        <rect x="177.75" y="860" width="175" height="36" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(182.75 867)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="34.5" y="17">申请受理成功</tspan>
+        </text>
+      </g>
+      <g id="Line_36">
+        <line x1="265.25" y1="814.5" x2="265.25" y2="850.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_37">
+        <text transform="translate(271.5 819.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="0" y="17">是</tspan>
+        </text>
+      </g>
+      <g id="Graphic_38">
+        <rect x="177.75" y="940.5" width="175" height="36" fill="white"/>
+        <rect x="177.75" y="940.5" width="175" height="36" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(182.75 947.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="26.5" y="17">跳转到成功页面</tspan>
+        </text>
+      </g>
+      <g id="Line_39">
+        <line x1="265.25" y1="896" x2="265.25" y2="930.6" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_40">
+        <path d="M 227.975 1021 L 302.525 1021 C 311.3432 1021 318.5 1029.064 318.5 1039 C 318.5 1048.936 311.3432 1057 302.525 1057 L 227.975 1057 C 219.1568 1057 212 1048.936 212 1039 C 212 1029.064 219.1568 1021 227.975 1021 Z" fill="white"/>
+        <path d="M 227.975 1021 L 302.525 1021 C 311.3432 1021 318.5 1029.064 318.5 1039 C 318.5 1048.936 311.3432 1057 302.525 1057 L 227.975 1057 C 219.1568 1057 212 1048.936 212 1039 C 212 1029.064 219.1568 1021 227.975 1021 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(227.65 1028)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="21.599998" y="17">结束</tspan>
+        </text>
+      </g>
+      <g id="Line_41">
+        <line x1="265.25" y1="976.5" x2="265.25" y2="1011.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_50">
+        <path d="M 531.5 762 L 531.5 752 L 531.9258 682.83984 L 367.65 683 L 362.65 683" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

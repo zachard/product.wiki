@@ -1,0 +1,734 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" viewBox="310 86 689 3194" width="689" height="3194">
+  <defs>
+    <font-face font-family="Helvetica Neue" font-size="13" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="PingFang SC" font-size="16" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="PingFang SC" font-size="14" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <font-face font-family="Apple Symbols" font-size="14" panose-1="2 0 0 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-73.24219" underline-thickness="48.828125" slope="0" x-height="392.57812" cap-height="546.3867" ascent="666.5039" descent="-250" font-weight="400">
+      <font-face-src>
+        <font-face-name name="AppleSymbols"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.16 
+    <dc:date>2020-08-12 06:32:02 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" stroke-opacity="1" stroke="none" stroke-dasharray="none" fill="none" fill-opacity="1">
+    <title>Canvas 1</title>
+    <rect fill="white" x="310" y="86" width="689" height="3194"/>
+    <g id="Canvas_1: Layer 1">
+      <title>Layer 1</title>
+      <g id="Graphic_3">
+        <circle cx="340.5" cy="152.5" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="152.5" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 144.818)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V3.8.7</tspan>
+        </text>
+      </g>
+      <g id="Graphic_4">
+        <text transform="translate(324.5 91)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="0" y="17">版本</tspan>
+        </text>
+      </g>
+      <g id="Graphic_6">
+        <circle cx="340.5" cy="353" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="353" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 345.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V3.8.9</tspan>
+        </text>
+      </g>
+      <g id="Graphic_7">
+        <text transform="translate(383.5 142.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2015-01-13</tspan>
+        </text>
+      </g>
+      <g id="Graphic_8">
+        <text transform="translate(383.5 172.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">【新增】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、基金定投（支持普通基金、指数宝定投、活期宝定期充值）；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、搜索可查阅搜索记录；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、为新手准备的帮助中心上线。</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75"> </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="95">【优化】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="95"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="115">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="115">、自选股增加估值展示；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="135">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="135">、首页资产的展示优化。</tspan>
+        </text>
+      </g>
+      <g id="Line_11">
+        <line x1="340.5" y1="182.50002" x2="340.5" y2="313.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_13">
+        <text transform="translate(383.5 343)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2015-04-27</tspan>
+        </text>
+      </g>
+      <g id="Graphic_12">
+        <text transform="translate(383.5 373)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">【新增】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35"> 1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、首页新增热点投资和热门基金，找基更方便；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55"> 2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、基金排行增加更多周期排行数据，选基更便捷；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75"> 3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、支持模糊搜索找基金。</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75"> </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="95">【优化】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="95"> </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="115"> 行情数据更新提速，继续全网领先。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_14">
+        <circle cx="340.5" cy="541" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="541" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 533.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V4.0.1</tspan>
+        </text>
+      </g>
+      <g id="Line_15">
+        <line x1="340.5" y1="383" x2="340.5" y2="501.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_17">
+        <text transform="translate(383.5 531)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2015-08-13</tspan>
+        </text>
+      </g>
+      <g id="Graphic_16">
+        <text transform="translate(383.5 561)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">【新增】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">  </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、买基金新增热门基金、新基金等选择，购买更快捷；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、资讯正文全新改版，好基金购买一步直达，不再错过。</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55"> </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="75">【优化】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75"> </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="95">自选、排行、净值、估值、评级优化，分类更合理，显示更清晰；</tspan>
+        </text>
+      </g>
+      <g id="Graphic_18">
+        <circle cx="340.5" cy="707" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="707" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 699.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V4.1.0</tspan>
+        </text>
+      </g>
+      <g id="Line_19">
+        <line x1="340.5" y1="571" x2="340.5" y2="667.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_20">
+        <text transform="translate(383.5 697)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2015-11-25</tspan>
+        </text>
+      </g>
+      <g id="Graphic_21">
+        <text transform="translate(383.5 727)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">【更新日志】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">1218</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">财富节年度盛典，亿万现金红包感恩回馈，更有限量高收益产品限时抢！</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、新增分红设置：收益不再睡大觉，再投资循环获利；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、超级互转功能：独家赚钱技能，高收益，不耽误，哪里赚钱转哪里，</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">T+1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">确认，赚钱快人一步。</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="95">4</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">、卖基金极速回活期宝：卖基金资金，</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="95">T+1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">极速到账活期宝，享活期宝收益。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_22">
+        <circle cx="340.5" cy="869.5" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="869.5" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 861.818)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V4.1.5</tspan>
+        </text>
+      </g>
+      <g id="Graphic_23">
+        <text transform="translate(383.5 859.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2016-01-07</tspan>
+        </text>
+      </g>
+      <g id="Line_24">
+        <line x1="340.5" y1="737" x2="340.5" y2="829.6" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_25">
+        <text transform="translate(383.5 889.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">【更新日志】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">2600</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">多只产品任您挑，基金申购费率全线</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">折起，先帮您省，再帮您赚！</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、首页新增一大波固收产品，</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">7</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">天</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">~24</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">个月，年化收益最高超</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">7%</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">，远高于存款，又赚的安心！</tspan>
+        </text>
+      </g>
+      <g id="Graphic_26">
+        <circle cx="340.5" cy="992" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="992" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 984.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V4.2.2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_27">
+        <text transform="translate(383.5 982)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2016-05-05</tspan>
+        </text>
+      </g>
+      <g id="Line_28">
+        <line x1="340.5" y1="899.5" x2="340.5" y2="952.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_29">
+        <text transform="translate(383.5 1012)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">【新增】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">  </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">首页导航栏，界面更美，操作更爽。</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">每日签到领财富币，当钱花。</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55"> </tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">行情中心，大盘变化时刻掌握，投资机会不容错过。</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="95">【优化】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="95"> </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="115">1、 </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="115">基金吧优化，逆天颜值让你一见倾心。</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="135">2、我的资产明细，明明白白计算收益，投资心中有数，理财有如神助。</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="135"> </tspan>
+        </text>
+      </g>
+      <g id="Graphic_30">
+        <circle cx="340.5" cy="1189.5" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="1189.5" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 1181.818)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V4.4.1</tspan>
+        </text>
+      </g>
+      <g id="Line_31">
+        <line x1="340.5" y1="1022" x2="340.5" y2="1149.6" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_32">
+        <text transform="translate(383.5 1179.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2016-12-14</tspan>
+        </text>
+      </g>
+      <g id="Graphic_33">
+        <text transform="translate(383.5 1209.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次升级</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1.</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">【</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">1218</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">财富节】</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">12</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">月</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">16</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">日</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">~12</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">月</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">29</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">日，全民畅享</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">倍体验金，错过再等</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">年！</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2.</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">【模拟组合】震撼来袭，深度挖掘组合投资机会，跟牛人赚收益；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3.</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">【在线客服】全新上线，服务有我，满意由您；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="95">4.</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">【小定投】每日定投</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="95">10</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">元，小投资派上大用场；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="115">5.</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="115">【我】我页面换新颜，资产查看更清晰，功能分类一目了然。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_34">
+        <circle cx="340.5" cy="1368" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="1368" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 1360.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V4.5.2</tspan>
+        </text>
+      </g>
+      <g id="Line_35">
+        <line x1="340.5" y1="1219.5" x2="340.5" y2="1328.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_36">
+        <text transform="translate(383.5 1358)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2017-03-02</tspan>
+        </text>
+      </g>
+      <g id="Graphic_37">
+        <text transform="translate(383.5 1388)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次升级</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1.</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">一大波低风险、稳收益债券基金上线了；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2.</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">优化活期宝的访问体验。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_38">
+        <circle cx="340.5" cy="1489" r="30.0000479370568" fill="white"/>
+        <circle cx="340.5" cy="1489" r="30.0000479370568" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 1481.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V4.5.3</tspan>
+        </text>
+      </g>
+      <g id="Line_39">
+        <line x1="340.5" y1="1398" x2="340.5" y2="1449.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_40">
+        <text transform="translate(383.5 1479)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2017-04-27</tspan>
+        </text>
+      </g>
+      <g id="Graphic_41">
+        <text transform="translate(383.5 1509)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次升级</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、排行、估值、净值列表支持特色筛选，数据更全，选择更准；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、搜索支持热搜展示和全拼搜索，结果一步直达；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、全面升级推送系统，交易信息更加实时。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_42">
+        <circle cx="340.5" cy="1629.5" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="1629.5" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 1621.818)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.1.1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_43">
+        <text transform="translate(383.5 1619.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2017-11-27</tspan>
+        </text>
+      </g>
+      <g id="Graphic_44">
+        <text transform="translate(383.5 1649.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">号外：天天基金网</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">APP </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">更名为</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15"> </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">天天基金</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">APP</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">了！产品更多，服务更好！</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="35">版本更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、财富号红包重磅来袭，理财更省更安心；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、自选优化，同步更快，展示更美；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="95">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">、修复部分机型接收交易消息提示异常。</tspan>
+        </text>
+      </g>
+      <g id="Line_45">
+        <line x1="340.5" y1="1519" x2="340.5" y2="1589.6" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_46">
+        <circle cx="340.5" cy="1788" r="30.0000479370568" fill="white"/>
+        <circle cx="340.5" cy="1788" r="30.0000479370568" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 1780.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.1.1</tspan>
+        </text>
+      </g>
+      <g id="Line_47">
+        <line x1="340.5" y1="1659.5" x2="340.5" y2="1748.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_48">
+        <text transform="translate(383.5 1778)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2018-04-08</tspan>
+        </text>
+      </g>
+      <g id="Graphic_49">
+        <text transform="translate(383.5 1810)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">新更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、财富币有赚有玩，更有猜涨跌嗨翻天；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、高端理财、天添金支持卡券，优惠享不停；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、新客专享</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">88888</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">元体验金，本金我出，收益归你！</tspan>
+        </text>
+      </g>
+      <g id="Graphic_50">
+        <circle cx="340.5" cy="1929.5" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="1929.5" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 1921.818)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.3.0</tspan>
+        </text>
+      </g>
+      <g id="Line_51">
+        <line x1="340.5" y1="1818" x2="340.5" y2="1889.6" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_52">
+        <text transform="translate(383.5 1919.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2018-05-02</tspan>
+        </text>
+      </g>
+      <g id="Graphic_53">
+        <text transform="translate(383.5 1950.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、全新稳健理财新增产品日历，还可设置产品提醒；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、全新消息中心，类别更清晰，重要提示不错过；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、持仓详情页优化，收益更清晰；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="95">4</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">、大数据榜单优化，全方位轻松选基金；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="115">5</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="115">、搜索支持模糊搜索，查找产品更简易。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_54">
+        <circle cx="340.5" cy="2111" r="30.000047937057" fill="white"/>
+        <circle cx="340.5" cy="2111" r="30.000047937057" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 2103.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.5.0</tspan>
+        </text>
+      </g>
+      <g id="Line_55">
+        <line x1="340.5" y1="1959.5" x2="340.5" y2="2071.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_56">
+        <text transform="translate(383.5 2101)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2018-08-16</tspan>
+        </text>
+      </g>
+      <g id="Graphic_57">
+        <text transform="translate(383.5 2131)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、活期宝智能充值多基金，快取限额可累加；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、活期宝智能互转，快取限额可累加；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、全新基金吧，达人观点刷不停。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_58">
+        <circle cx="340.5" cy="2248.5" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="2248.5" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 2240.818)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.5.1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_59">
+        <text transform="translate(383.5 2238.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2018-09-10</tspan>
+        </text>
+      </g>
+      <g id="Graphic_60">
+        <text transform="translate(383.5 2268.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、全新定投专区，助你穿越牛熊；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、资产页月度账单来啦，明明白白投资；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、稳健理财优化，净值型固收产品全新改版</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="95">4</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">、基金吧发贴优化，基金产品和话题随心转发。</tspan>
+        </text>
+      </g>
+      <g id="Line_61">
+        <line x1="340.5" y1="2141" x2="340.5" y2="2208.6" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_62">
+        <circle cx="340.5" cy="2405" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="2405" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 2397.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.5.5</tspan>
+        </text>
+      </g>
+      <g id="Line_63">
+        <line x1="340.5" y1="2278.5" x2="340.5" y2="2365.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_64">
+        <text transform="translate(383.5 2395)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2018-10-25</tspan>
+        </text>
+      </g>
+      <g id="Graphic_65">
+        <text transform="translate(383.5 2425)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、财富号全新陪伴服务，选基更轻松，持仓更安心；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、高端理财新增更多维度选产品；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、足迹增加访问时间和快捷加自选；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="95">4</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">、首页、社区话题样式更新，观点碰撞更有趣；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="115">5</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="115">、资讯评论更新，互动更直观。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_66">
+        <circle cx="340.5" cy="2582" r="30.000047937057" fill="white"/>
+        <circle cx="340.5" cy="2582" r="30.000047937057" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 2574.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.6.0</tspan>
+        </text>
+      </g>
+      <g id="Graphic_67">
+        <text transform="translate(383.5 2572)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2018-12-05</tspan>
+        </text>
+      </g>
+      <g id="Line_68">
+        <line x1="340.5" y1="2435" x2="340.5" y2="2542.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_69">
+        <text transform="translate(383.5 2602)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">版本更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、【重磅】全新投资子账户，目标理财更轻松；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、搜索升级，热搜更及时，查找更全面更智能；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、社区帖子排序优化，个人标签展示持仓周期，互动更有趣。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_70">
+        <circle cx="340.5" cy="2722" r="30.000047937057" fill="white"/>
+        <circle cx="340.5" cy="2722" r="30.000047937057" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 2714.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.6.1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_71">
+        <text transform="translate(383.5 2712)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2018-12-26</tspan>
+        </text>
+      </g>
+      <g id="Line_72">
+        <line x1="340.5" y1="2612" x2="340.5" y2="2682.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_73">
+        <text transform="translate(383.5 2739)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">版本更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、子账户优化交易查询，账户资产展示更直观；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、大</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">V</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">申请财富号，可开通文章专栏，投资达人实力圈粉；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、短期理财支持</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">100%</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">超级转换，资金利用更高效。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_74">
+        <circle cx="340.5" cy="2862" r="30.000047937057" fill="white"/>
+        <circle cx="340.5" cy="2862" r="30.000047937057" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 2854.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V5.7.0</tspan>
+        </text>
+      </g>
+      <g id="Graphic_75">
+        <text transform="translate(383.5 2852)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2019-01-24</tspan>
+        </text>
+      </g>
+      <g id="Line_76">
+        <line x1="340.5" y1="2752" x2="340.5" y2="2822.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_77">
+        <text transform="translate(383.5 2882)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、全新</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35"> [</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">智慧定投</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">上线，止盈策略让你的投资如虎添翼；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、基金列表</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55"> [</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">筛选</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">更强大，达人选基更轻松；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">产品页</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">购买信息更直观，交易节点一目了然。</tspan>
+        </text>
+      </g>
+      <g id="Graphic_78">
+        <circle cx="340.5" cy="3002" r="30.0000479370569" fill="white"/>
+        <circle cx="340.5" cy="3002" r="30.0000479370569" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 2994.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V6.0.0</tspan>
+        </text>
+      </g>
+      <g id="Graphic_79">
+        <text transform="translate(383.5 2992)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2019-07-16</tspan>
+        </text>
+      </g>
+      <g id="Graphic_80">
+        <text transform="translate(383.5 3022)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">子账户</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">实时跟踪偏离，一键跟调智能无忧；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">资讯</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">发现更多好文达人。及时要闻、热门贴子刷不停；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">基金吧</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">上线全新动态表情，随心卖个萌</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">(</tspan>
+          <tspan font-family="Apple Symbols" font-size="14" font-weight="400" fill="black" y="75">∩</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">_</tspan>
+          <tspan font-family="Apple Symbols" font-size="14" font-weight="400" fill="black" y="75">∩</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">)</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">。</tspan>
+        </text>
+      </g>
+      <g id="Line_81">
+        <line x1="340.5" y1="2892" x2="340.5" y2="2962.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_82">
+        <circle cx="340.5" cy="3142" r="30.000047937057" fill="white"/>
+        <circle cx="340.5" cy="3142" r="30.000047937057" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(321.5 3134.318)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="13" font-weight="400" fill="black" x=".5725" y="12">V6.1.6</tspan>
+        </text>
+      </g>
+      <g id="Line_83">
+        <line x1="340.5" y1="3032" x2="340.5" y2="3102.1" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_84">
+        <text transform="translate(383.5 3132)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1563194e-19" y="15">时间</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">: 2019-11-14</tspan>
+        </text>
+      </g>
+      <g id="Graphic_85">
+        <text transform="translate(383.5 3162)" fill="black">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="0" y="15">本次更新：</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="35">1</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">基金品种页</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">新增特色标签数据，选基金更轻松；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="55">2</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">搜索</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="55">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="55">支持搜功能、专题、组合、帮助，极速触达；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="75">3</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">自选</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="75">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="75">支持查看添加来的收益，横屏查阅更高效；</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="0" y="95">4</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">、</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="95">[</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">家庭账户</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="95">] </tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="95">新增资金流统计。</tspan>
+        </text>
+      </g>
+      <g id="Line_91">
+        <line x1="340.71897" y1="3171.9992" x2="341.42774" y2="3269.1003" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>
