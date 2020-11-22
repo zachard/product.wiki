@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="90 50 781 1329" width="781" height="1329">
+  <defs>
+    <font-face font-family="PingFang SC" font-size="14" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="PingFang SC" font-size="16" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica" font-size="14" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.16 
+    <dc:date>2020-11-13 04:00:16 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" stroke-dasharray="none" stroke="none" fill-opacity="1" fill="none" stroke-opacity="1">
+    <title>Canvas 1</title>
+    <rect fill="white" x="90" y="50" width="781" height="1329"/>
+    <g id="Canvas_1: Layer 1">
+      <title>Layer 1</title>
+      <g id="Group_3">
+        <g id="Graphic_62">
+          <rect x="277.5" y="1305" width="300.75208" height="73" fill="white"/>
+          <rect x="277.5" y="1305" width="300.75208" height="73" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 1311.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.3760376" y="15">包含猜黄金涨跌赢红包、晒收益赢红包、提问</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="4.0180376" y="35">有奖等活动, 只是活动入口在资产板块, 用户不</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="124.37604" y="55">易发现</tspan>
+          </text>
+        </g>
+        <g id="Graphic_61">
+          <rect x="578.2521" y="1305" width="291.68683" height="73" fill="white"/>
+          <rect x="578.2521" y="1305" width="291.68683" height="73" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 1331.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="133.84341" y="15">无</tspan>
+          </text>
+        </g>
+        <g id="Graphic_60">
+          <rect x="90.5" y="1305" width="187" height="73" fill="#dadada"/>
+          <rect x="90.5" y="1305" width="187" height="73" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 1330.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">活动中心</tspan>
+          </text>
+        </g>
+        <g id="Graphic_59">
+          <rect x="578.2521" y="1229" width="291.68683" height="76" fill="white"/>
+          <rect x="578.2521" y="1229" width="291.68683" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 1237)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="6.485414" y="15">签到领积分, 积分可用于预测涨跌, 积分商城</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".8434143" y="35">兑换理财卡券、哈罗单车月卡、美团外卖代金</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="70.843414" y="55">券、滴滴快车券等权益</tspan>
+          </text>
+        </g>
+        <g id="Graphic_58">
+          <rect x="90.5" y="1229" width="187" height="76" fill="#dadada"/>
+          <rect x="90.5" y="1229" width="187" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 1256)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">积分中心</tspan>
+          </text>
+        </g>
+        <g id="Graphic_57">
+          <rect x="277.5" y="1229" width="300.75208" height="76" fill="white"/>
+          <rect x="277.5" y="1229" width="300.75208" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 1257)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="138.37604" y="15">无</tspan>
+          </text>
+        </g>
+        <g id="Graphic_53">
+          <rect x="578.2521" y="1153" width="291.68683" height="76" fill="white"/>
+          <rect x="578.2521" y="1153" width="291.68683" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 1161)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="2.2434143" y="15">提供包含连续3年5星评级、连续5年正收益、</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".8434143" y="35">十年老牌、基金规模、成立年限、申购费率等</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="70.843414" y="55">筛选指标的基金筛选器</tspan>
+          </text>
+        </g>
+        <g id="Graphic_52">
+          <rect x="90.5" y="1153" width="187" height="76" fill="#dadada"/>
+          <rect x="90.5" y="1153" width="187" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 1180)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="48.5" y="17">基金筛选器</tspan>
+          </text>
+        </g>
+        <g id="Graphic_51">
+          <rect x="277.5" y="1153" width="300.75208" height="76" fill="white"/>
+          <rect x="277.5" y="1153" width="300.75208" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 1181)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="138.37604" y="15">无</tspan>
+          </text>
+        </g>
+        <g id="Graphic_50">
+          <rect x="90.5" y="1083" width="187" height="70" fill="#dadada"/>
+          <rect x="90.5" y="1083" width="187" height="70" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 1107)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="48.5" y="17">指数信号灯</tspan>
+          </text>
+        </g>
+        <g id="Graphic_49">
+          <rect x="277.5" y="1083" width="300.75208" height="70" fill="white"/>
+          <rect x="277.5" y="1083" width="300.75208" height="70" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 1098)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="2.5480376" y="15">指数红绿灯, 入口为发现-基金-指数红绿灯, 比</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="36.197038" y="35">较明显, 且可供选择的指数基金较多</tspan>
+          </text>
+        </g>
+        <g id="Graphic_48">
+          <rect x="578.2521" y="1083" width="291.68683" height="70" fill="white"/>
+          <rect x="578.2521" y="1083" width="291.68683" height="70" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 1088)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="6.429414" y="15">华夏指数通、大盘信号灯, 入口为理财-财富</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.750414" y="35">号-华夏指数通/大盘信号灯, 比较隐蔽, 且可</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="70.843414" y="55">供选择的指数基金较少</tspan>
+          </text>
+        </g>
+        <g id="Graphic_47">
+          <rect x="277.5" y="1008" width="300.75208" height="75" fill="white"/>
+          <rect x="277.5" y="1008" width="300.75208" height="75" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 1035.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="34.783038" y="15">发现-黄金入口, 一级入口, 方便找到</tspan>
+          </text>
+        </g>
+        <g id="Graphic_46">
+          <rect x="578.2521" y="1008" width="291.68683" height="75" fill="white"/>
+          <rect x="578.2521" y="1008" width="291.68683" height="75" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 1015.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="2.1944143" y="15">默认首页-工具箱更多-黄金入口, 默认为二级</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="2.3064143" y="35">入口, 隐藏较深, 不便查找, 但是用户可调整为</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="98.84341" y="55">首页一级入口</tspan>
+          </text>
+        </g>
+        <g id="Graphic_45">
+          <rect x="90.5" y="1008" width="187" height="75" fill="#dadada"/>
+          <rect x="90.5" y="1008" width="187" height="75" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 1034.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">黄金基金</tspan>
+          </text>
+        </g>
+        <g id="Graphic_44">
+          <rect x="578.2521" y="953" width="291.68683" height="55" fill="white"/>
+          <rect x="578.2521" y="953" width="291.68683" height="55" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 960.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="6.443414" y="15">包含焦点、推荐、观点、欧元、股市等25个</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="105.84341" y="35">频道的资讯</tspan>
+          </text>
+        </g>
+        <g id="Graphic_43">
+          <rect x="277.5" y="953" width="300.75208" height="55" fill="white"/>
+          <rect x="277.5" y="953" width="300.75208" height="55" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 970.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.3760376" y="15">包含快讯、热点、基金、行情各个方面的资讯</tspan>
+          </text>
+        </g>
+        <g id="Graphic_42">
+          <rect x="90.5" y="953" width="187" height="55" fill="#dadada"/>
+          <rect x="90.5" y="953" width="187" height="55" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 969.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="72.5" y="17">资讯</tspan>
+          </text>
+        </g>
+        <g id="Graphic_41">
+          <rect x="90.5" y="884" width="187" height="69" fill="#dadada"/>
+          <rect x="90.5" y="884" width="187" height="69" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 907.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="72.5" y="17">社区</tspan>
+          </text>
+        </g>
+        <g id="Graphic_40">
+          <rect x="277.5" y="884" width="300.75208" height="69" fill="white"/>
+          <rect x="277.5" y="884" width="300.75208" height="69" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 888.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="12.376038" y="15">分为大咖、财富专栏、看点、短视频、讨论</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1.1970376" y="35">区、财富小组等模块, 包含问答、话题、发帖、</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="89.37604" y="55">评论、点赞等功能</tspan>
+          </text>
+        </g>
+        <g id="Graphic_39">
+          <rect x="578.2521" y="884" width="291.68683" height="69" fill="white"/>
+          <rect x="578.2521" y="884" width="291.68683" height="69" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 898.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="3.6644143" y="15">基金吧, 包含问答、话题、发帖、评论、点赞</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="119.84341" y="35">等功能</tspan>
+          </text>
+        </g>
+        <g id="Graphic_38">
+          <rect x="277.5" y="828" width="300.75208" height="56" fill="white"/>
+          <rect x="277.5" y="828" width="300.75208" height="56" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 836)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="4.0180376" y="15">财富号, 只针对金融机构开放, 且目前开放的金</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="110.37604" y="35">融机构不多</tspan>
+          </text>
+        </g>
+        <g id="Graphic_37">
+          <rect x="90.5" y="828" width="187" height="56" fill="#dadada"/>
+          <rect x="90.5" y="828" width="187" height="56" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 845)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="32.5" y="17">财经自媒体平台</tspan>
+          </text>
+        </g>
+        <g id="Graphic_36">
+          <rect x="578.2521" y="828" width="291.68683" height="56" fill="white"/>
+          <rect x="578.2521" y="828" width="291.68683" height="56" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 836)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="3.6644143" y="15">财富号, 同时针对个人、媒体、企业及其他类</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="91.84341" y="35">型组织机构开放</tspan>
+          </text>
+        </g>
+        <g id="Graphic_35">
+          <rect x="90.5" y="760" width="187" height="68" fill="#dadada"/>
+          <rect x="90.5" y="760" width="187" height="68" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 783)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">基金组合</tspan>
+          </text>
+        </g>
+        <g id="Graphic_34">
+          <rect x="578.2521" y="760" width="291.68683" height="68" fill="white"/>
+          <rect x="578.2521" y="760" width="291.68683" height="68" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 774)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="10.664414" y="15">组合宝, 包含牛人组合、追求回报、稳健理</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="70.843414" y="35">财、活钱管理四个分类</tspan>
+          </text>
+        </g>
+        <g id="Graphic_33">
+          <rect x="277.5" y="760" width="300.75208" height="68" fill="white"/>
+          <rect x="277.5" y="760" width="300.75208" height="68" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 774)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1.1970376" y="15">精选组合, 包含稳健策略、均衡策略、高收益策</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="110.37604" y="35">略三个分类</tspan>
+          </text>
+        </g>
+        <g id="Graphic_32">
+          <rect x="578.2521" y="666" width="291.68683" height="94" fill="white"/>
+          <rect x="578.2521" y="666" width="291.68683" height="94" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 673)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1.7464143" y="15">优选基金</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">, </tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">由天天基金研究中心通过独创的</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">3G</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="6.485414" y="35">研究体系, 以量化指标筛选, 结合实地调研和</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="3.6644143" y="55">市场深入分析, 为投资者提供的优质基金理财</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="126.84341" y="75">方案</tspan>
+          </text>
+        </g>
+        <g id="Graphic_31">
+          <rect x="277.5" y="666" width="300.75208" height="94" fill="white"/>
+          <rect x="277.5" y="666" width="300.75208" height="94" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 693)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.7610376" y="15">好基工作室</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">, </tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">由支付宝</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">-</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">理财智库联合金牛奖评</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="103.37604" y="35">审团严格筛选</tspan>
+          </text>
+        </g>
+        <g id="Graphic_30">
+          <rect x="90.5" y="666" width="187" height="94" fill="#dadada"/>
+          <rect x="90.5" y="666" width="187" height="94" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 702)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">基金推荐</tspan>
+          </text>
+        </g>
+        <g id="Graphic_29">
+          <rect x="90.5" y="585.5" width="187" height="80.5" fill="#dadada"/>
+          <rect x="90.5" y="585.5" width="187" height="80.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 614.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="48.5" y="17">高净值理财</tspan>
+          </text>
+        </g>
+        <g id="Graphic_28">
+          <rect x="277.5" y="585.5" width="300.75208" height="80.5" fill="white"/>
+          <rect x="277.5" y="585.5" width="300.75208" height="80.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 595.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1.1970376" y="15">尊享，包含信托专区、基金专户两大模块. 理财</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1.1970376" y="35">产品门槛高, 购买需要进行资格认证及签署风险</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="131.37604" y="55">协议</tspan>
+          </text>
+        </g>
+        <g id="Graphic_27">
+          <rect x="578.2521" y="585.5" width="291.68683" height="80.5" fill="white"/>
+          <rect x="578.2521" y="585.5" width="291.68683" height="80.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 595.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="4.5954143" y="15">高端理财</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">, </tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">包含私募、</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">FOF</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">、基金专户等产品</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".05941431" y="35">模块</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">, </tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">理财产品门槛高</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="35">, </tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">购买需要进行合格投资</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="119.84341" y="55">者验证</tspan>
+          </text>
+        </g>
+        <g id="Graphic_26">
+          <rect x="90.5" y="443" width="187" height="142.5" fill="#dadada"/>
+          <rect x="90.5" y="443" width="187" height="142.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 503.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="72.5" y="17">自选</tspan>
+          </text>
+        </g>
+        <g id="Graphic_25">
+          <rect x="277.5" y="443" width="300.75208" height="142.5" fill="white"/>
+          <rect x="277.5" y="443" width="300.75208" height="142.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 474.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1.1970376" y="15">可将股票、基金添加至自选, 股票自选可查看市</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="1.1970376" y="35">场及板块行情、自选股票资讯等信息, 基金自选</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.3760376" y="55">可查看主要指数行情、基金添加自选以来的收</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="124.37604" y="75">益情况</tspan>
+          </text>
+        </g>
+        <g id="Graphic_24">
+          <rect x="578.2521" y="443" width="291.68683" height="142.5" fill="white"/>
+          <rect x="578.2521" y="443" width="291.68683" height="142.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 454.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="3.6644143" y="15">可将基金、组合添加至自选, 基金自选可查看</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".8434143" y="35">主要指数行情、自选基金资讯、基金添加以来</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".8574143" y="55">的收益(入口隐藏在排行功能中)、PK功能可从</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="3.6644143" y="75">收益、业绩、盈利概率等方面对比基金, 组合</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".8434143" y="95">自选可查看自选组合和我的组合的净值估算、</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="112.84341" y="115">净值信息</tspan>
+          </text>
+        </g>
+        <g id="Graphic_23">
+          <rect x="578.2521" y="367" width="291.68683" height="76" fill="white"/>
+          <rect x="578.2521" y="367" width="291.68683" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 375)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".8434143" y="15">普通定投、目标止盈定投、移动止盈定投、慧</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="6.485414" y="35">定投, 其中后三种定投策略为智能定投, 可自</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="119.84341" y="55">动赎回</tspan>
+          </text>
+        </g>
+        <g id="Graphic_22">
+          <rect x="277.5" y="367" width="300.75208" height="76" fill="white"/>
+          <rect x="277.5" y="367" width="300.75208" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 395)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="8.197038" y="15">普通定投、均线策略智能定投, 不能自动赎回</tspan>
+          </text>
+        </g>
+        <g id="Graphic_21">
+          <rect x="90.5" y="367" width="187" height="76" fill="#dadada"/>
+          <rect x="90.5" y="367" width="187" height="76" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 394)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">基金定投</tspan>
+          </text>
+        </g>
+        <g id="Graphic_14">
+          <rect x="90.5" y="284" width="187" height="83" fill="#dadada"/>
+          <rect x="90.5" y="284" width="187" height="83" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 314.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">数据选基</tspan>
+          </text>
+        </g>
+        <g id="Graphic_13">
+          <rect x="578.2521" y="284" width="291.68683" height="83" fill="white"/>
+          <rect x="578.2521" y="284" width="291.68683" height="83" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 295.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="2.2294143" y="15">近1月购买人数最多、近1周购买人数最多、定</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="4.8334143" y="35">投人气榜、近1周访问量TOP10、半年度优基</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="63.843414" y="55">盘点、高夏普比率基金等</tspan>
+          </text>
+        </g>
+        <g id="Graphic_12">
+          <rect x="277.5" y="284" width="300.75208" height="83" fill="white"/>
+          <rect x="277.5" y="284" width="300.75208" height="83" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 305.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="13.916038" y="15">近一周持仓</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" y="15">10000</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">元以上用户购买最多的基</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="14.713928" y="35">金、</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">近一周购买人数最多的基金</tspan>
+            <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" y="35">(</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="35">不含货基</tspan>
+            <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" y="35">)</tspan>
+          </text>
+        </g>
+        <g id="Graphic_11">
+          <rect x="277.5" y="163.5" width="300.75208" height="120.5" fill="white"/>
+          <rect x="277.5" y="163.5" width="300.75208" height="120.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 183.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="3.5280376" y="15">可按基金业绩、定投业绩、估值三个维度排行, </tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.3760376" y="35">业绩统计的时间维度分为今年来、日涨幅、近</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.3760376" y="55">一月、近三月、近六月、近一年、近两年、近</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="6.3490376" y="75">三年、近五年、成立来. 数据不支持横屏展示. </tspan>
+          </text>
+        </g>
+        <g id="Graphic_10">
+          <rect x="90.5" y="163.5" width="187" height="120.5" fill="#dadada"/>
+          <rect x="90.5" y="163.5" width="187" height="120.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 212.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="56.5" y="17">基金排行</tspan>
+          </text>
+        </g>
+        <g id="Graphic_9">
+          <rect x="578.2521" y="163.5" width="291.68683" height="120.5" fill="white"/>
+          <rect x="578.2521" y="163.5" width="291.68683" height="120.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 163.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x=".8434143" y="15">可按基金业绩、定投业绩、销量、访问量、近</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="5.995414" y="35">一个月定投销量、估值、评级多个维度排行, </tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="9.229414" y="55">业绩统计时间维度分为日涨幅、近1周、近1</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="13.436414" y="75">月、近3月、近6月、今年来、近1年、近2</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="2.2644143" y="95">年、近3年、近5年、成立来. 数据支持横屏展</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="131.99541" y="115">示. </tspan>
+          </text>
+        </g>
+        <g id="Graphic_8">
+          <rect x="277.5" y="128" width="300.75208" height="35.5" fill="white"/>
+          <rect x="277.5" y="128" width="300.75208" height="35.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 135.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="124.37604" y="15">余额宝</tspan>
+          </text>
+        </g>
+        <g id="Graphic_7">
+          <rect x="90.5" y="128" width="187" height="35.5" fill="#dadada"/>
+          <rect x="90.5" y="128" width="187" height="35.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(95.5 134.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="8.5" y="17">活期资金管理服务产品</tspan>
+          </text>
+        </g>
+        <g id="Graphic_6">
+          <rect x="578.2521" y="128" width="291.68683" height="35.5" fill="white"/>
+          <rect x="578.2521" y="128" width="291.68683" height="35.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 135.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" x="119.84341" y="15">活期宝</tspan>
+          </text>
+        </g>
+        <g id="Graphic_5">
+          <rect x="578.2521" y="92.5" width="291.68683" height="35.5" fill="#dadada"/>
+          <rect x="578.2521" y="92.5" width="291.68683" height="35.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(583.2521 99.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="108.84341" y="17">天天基金</tspan>
+          </text>
+        </g>
+        <g id="Graphic_4">
+          <rect x="277.5" y="92.5" width="300.75208" height="35.5" fill="#dadada"/>
+          <rect x="277.5" y="92.5" width="300.75208" height="35.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(282.5 99.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="113.37604" y="17">蚂蚁财富</tspan>
+          </text>
+        </g>
+        <g id="Graphic_2">
+          <rect x="90.5" y="92.5" width="187" height="35.5" fill="white"/>
+          <rect x="90.5" y="92.5" width="187" height="35.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        </g>
+      </g>
+      <g id="Graphic_20">
+        <rect x="90.5" y="50.5" width="779.4389" height="42" fill="white"/>
+        <rect x="90.5" y="50.5" width="779.4389" height="42" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(95.5 60.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="259.53545" y="17">蚂蚁财富</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">VS</tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">天天基金</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">-</tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">主要功能对比</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>
