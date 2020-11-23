@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" viewBox="-3 -.5 647 534" width="647" height="534">
+  <defs>
+    <font-face font-family="PingFang SC" font-size="14" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica" font-size="14" units-per-em="1000" underline-position="-75.68359" underline-thickness="49.316406" slope="0" x-height="522.9492" cap-height="717.28516" ascent="770.0195" descent="-229.98047" font-weight="400">
+      <font-face-src>
+        <font-face-name name="Helvetica"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="PingFang SC" font-size="16" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.16 
+    <dc:date>2020-07-10 06:42:47 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" fill-opacity="1" stroke-dasharray="none" stroke="none" stroke-opacity="1" fill="none">
+    <title>Canvas 1</title>
+    <rect fill="white" x="-3" y="-.5" width="647" height="534"/>
+    <g id="Canvas_1: Layer 1">
+      <title>Layer 1</title>
+      <g id="Group_2">
+        <g id="Graphic_20">
+          <rect x="425.5" y="205" width="218" height="41" fill="white"/>
+          <rect x="425.5" y="205" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(430.5 215.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="90" y="15">周四</tspan>
+          </text>
+        </g>
+        <g id="Graphic_19">
+          <rect x="235" y="205" width="190.5" height="41" fill="white"/>
+          <rect x="235" y="205" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(240 215.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="87.443" y="15">1</tspan>
+          </text>
+        </g>
+        <g id="Graphic_18">
+          <rect x="-2.5" y="205" width="237.5" height="41" fill="white"/>
+          <rect x="-2.5" y="205" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(2.5 215.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周三</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00~</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周三</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+          </text>
+        </g>
+        <g id="Graphic_17">
+          <rect x="235" y="164" width="190.5" height="41" fill="white"/>
+          <rect x="235" y="164" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(240 174.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">2</tspan>
+          </text>
+        </g>
+        <g id="Graphic_16">
+          <rect x="-2.5" y="164" width="237.5" height="41" fill="white"/>
+          <rect x="-2.5" y="164" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(2.5 174.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周二</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00~</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周三</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+          </text>
+        </g>
+        <g id="Graphic_15">
+          <rect x="425.5" y="164" width="218" height="41" fill="white"/>
+          <rect x="425.5" y="164" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(430.5 174.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="90" y="15">周四</tspan>
+          </text>
+        </g>
+        <g id="Graphic_14">
+          <rect x="-2.5" y="123" width="237.5" height="41" fill="white"/>
+          <rect x="-2.5" y="123" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(2.5 133.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周二</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00~</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周二</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+          </text>
+        </g>
+        <g id="Graphic_13">
+          <rect x="425.5" y="123" width="218" height="41" fill="white"/>
+          <rect x="425.5" y="123" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(430.5 133.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="90" y="15">周三</tspan>
+          </text>
+        </g>
+        <g id="Graphic_12">
+          <rect x="235" y="123" width="190.5" height="41" fill="white"/>
+          <rect x="235" y="123" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(240 133.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="87.443" y="15">1</tspan>
+          </text>
+        </g>
+        <g id="Graphic_11">
+          <rect x="235" y="82" width="190.5" height="41" fill="white"/>
+          <rect x="235" y="82" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(240 92.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">2</tspan>
+          </text>
+        </g>
+        <g id="Graphic_10">
+          <rect x="-2.5" y="82" width="237.5" height="41" fill="white"/>
+          <rect x="-2.5" y="82" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(2.5 92.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周一</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00~</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周二</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+          </text>
+        </g>
+        <g id="Graphic_9">
+          <rect x="425.5" y="82" width="218" height="41" fill="white"/>
+          <rect x="425.5" y="82" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(430.5 92.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="90" y="15">周三</tspan>
+          </text>
+        </g>
+        <g id="Graphic_8">
+          <rect x="235" y="41" width="190.5" height="41" fill="white"/>
+          <rect x="235" y="41" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(240 51.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="87.443" y="15">1</tspan>
+          </text>
+        </g>
+        <g id="Graphic_7">
+          <rect x="-2.5" y="41" width="237.5" height="41" fill="white"/>
+          <rect x="-2.5" y="41" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(2.5 51.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周一</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00~</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周一</tspan>
+            <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+          </text>
+        </g>
+        <g id="Graphic_6">
+          <rect x="425.5" y="41" width="218" height="41" fill="white"/>
+          <rect x="425.5" y="41" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(430.5 51.5)" fill="#787878">
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="90" y="15">周二</tspan>
+          </text>
+        </g>
+        <g id="Graphic_5">
+          <rect x="425.5" y="0" width="218" height="41" fill="#dadada"/>
+          <rect x="425.5" y="0" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(430.5 10.5)" fill="black">
+            <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x="14.924316" y="15">rollOutLatestArrivalTime</tspan>
+            <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="black" y="15">日期</tspan>
+          </text>
+        </g>
+        <g id="Graphic_4">
+          <rect x="235" y="0" width="190.5" height="41" fill="#dadada"/>
+          <rect x="235" y="0" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(240 12)" fill="black">
+            <tspan font-family="Helvetica" font-size="14" font-weight="400" fill="black" x="22.560547" y="14">rollOutEstimatedDays</tspan>
+          </text>
+        </g>
+        <g id="Graphic_3">
+          <rect x="-2.5" y="0" width="237.5" height="41" fill="#dadada"/>
+          <rect x="-2.5" y="0" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(2.5 9.5)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="81.75" y="17">转入时间</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_23">
+        <rect x="425.5" y="246" width="218" height="41" fill="white"/>
+        <rect x="425.5" y="246" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(430.5 256.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="90" y="15">周五</tspan>
+        </text>
+      </g>
+      <g id="Graphic_22">
+        <rect x="235" y="246" width="190.5" height="41" fill="white"/>
+        <rect x="235" y="246" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(240 256.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_21">
+        <rect x="-2.5" y="246" width="237.5" height="41" fill="white"/>
+        <rect x="-2.5" y="246" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(2.5 256.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周三</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00~</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周四</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+        </text>
+      </g>
+      <g id="Graphic_26">
+        <rect x="425.5" y="287" width="218" height="41" fill="white"/>
+        <rect x="425.5" y="287" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(430.5 297.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="90" y="15">周五</tspan>
+        </text>
+      </g>
+      <g id="Graphic_25">
+        <rect x="235" y="287" width="190.5" height="41" fill="white"/>
+        <rect x="235" y="287" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(240 297.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="87.443" y="15">1</tspan>
+        </text>
+      </g>
+      <g id="Graphic_24">
+        <rect x="-2.5" y="287" width="237.5" height="41" fill="white"/>
+        <rect x="-2.5" y="287" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(2.5 297.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周四</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00~</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周四</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+        </text>
+      </g>
+      <g id="Graphic_29">
+        <rect x="425.5" y="328" width="218" height="41" fill="white"/>
+        <rect x="425.5" y="328" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(430.5 338.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="83" y="15">下周一</tspan>
+        </text>
+      </g>
+      <g id="Graphic_28">
+        <rect x="235" y="328" width="190.5" height="41" fill="white"/>
+        <rect x="235" y="328" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(240 338.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">4</tspan>
+        </text>
+      </g>
+      <g id="Graphic_27">
+        <rect x="-2.5" y="328" width="237.5" height="41" fill="white"/>
+        <rect x="-2.5" y="328" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(2.5 338.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周四</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00~</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周五</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+        </text>
+      </g>
+      <g id="Graphic_32">
+        <rect x="425.5" y="369" width="218" height="41" fill="white"/>
+        <rect x="425.5" y="369" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(430.5 379.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="83" y="15">下周一</tspan>
+        </text>
+      </g>
+      <g id="Graphic_31">
+        <rect x="235" y="369" width="190.5" height="41" fill="white"/>
+        <rect x="235" y="369" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(240 379.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">3</tspan>
+        </text>
+      </g>
+      <g id="Graphic_30">
+        <rect x="-2.5" y="369" width="237.5" height="41" fill="white"/>
+        <rect x="-2.5" y="369" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(2.5 379.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周五</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00~</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周五</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+        </text>
+      </g>
+      <g id="Graphic_35">
+        <rect x="425.5" y="410" width="218" height="41" fill="white"/>
+        <rect x="425.5" y="410" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(430.5 420.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="83" y="15">下周二</tspan>
+        </text>
+      </g>
+      <g id="Graphic_34">
+        <rect x="235" y="410" width="190.5" height="41" fill="white"/>
+        <rect x="235" y="410" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(240 420.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">4</tspan>
+        </text>
+      </g>
+      <g id="Graphic_33">
+        <rect x="-2.5" y="410" width="237.5" height="41" fill="white"/>
+        <rect x="-2.5" y="410" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(2.5 420.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周五</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">15:00~</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周六</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+        </text>
+      </g>
+      <g id="Graphic_38">
+        <rect x="425.5" y="451" width="218" height="41" fill="white"/>
+        <rect x="425.5" y="451" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(430.5 461.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="83" y="15">下周二</tspan>
+        </text>
+      </g>
+      <g id="Graphic_37">
+        <rect x="235" y="451" width="190.5" height="41" fill="white"/>
+        <rect x="235" y="451" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(240 461.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">3</tspan>
+        </text>
+      </g>
+      <g id="Graphic_36">
+        <rect x="-2.5" y="451" width="237.5" height="41" fill="white"/>
+        <rect x="-2.5" y="451" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(2.5 461.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="39.522" y="15">周六</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00~</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">周天</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+        </text>
+      </g>
+      <g id="Graphic_41">
+        <rect x="425.5" y="492" width="218" height="41" fill="white"/>
+        <rect x="425.5" y="492" width="218" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(430.5 502.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="83" y="15">下周二</tspan>
+        </text>
+      </g>
+      <g id="Graphic_40">
+        <rect x="235" y="492" width="190.5" height="41" fill="white"/>
+        <rect x="235" y="492" width="190.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(240 502.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="86.05" y="15">2</tspan>
+        </text>
+      </g>
+      <g id="Graphic_39">
+        <rect x="-2.5" y="492" width="237.5" height="41" fill="white"/>
+        <rect x="-2.5" y="492" width="237.5" height="41" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(2.5 502.5)" fill="#787878">
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" x="32.522" y="15">周天</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00~</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">下周一</tspan>
+          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="#787878" y="15">00:00</tspan>
+          <tspan font-family="PingFang SC" font-size="14" font-weight="400" fill="#787878" y="15">前</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

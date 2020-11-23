@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="122 216 849 340" width="849" height="340">
+  <defs>
+    <font-face font-family="PingFang SC" font-size="16" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.16 
+    <dc:date>2020-07-20 14:36:05 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" stroke-opacity="1" stroke-dasharray="none" fill="none" stroke="none" fill-opacity="1">
+    <title>Canvas 1</title>
+    <rect fill="white" x="122" y="216" width="849" height="340"/>
+    <g id="Canvas_1: Layer 1">
+      <title>Layer 1</title>
+      <g id="Group_3">
+        <g id="Graphic_34">
+          <rect x="648.5" y="464.5" width="212.5" height="57" fill="white"/>
+          <rect x="648.5" y="464.5" width="212.5" height="57" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(653.5 482)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x=".802" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+          </text>
+        </g>
+        <g id="Graphic_33">
+          <rect x="410.5" y="464.5" width="238" height="57" fill="white"/>
+          <rect x="410.5" y="464.5" width="238" height="57" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(415.5 471)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="13.552" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="58" y="39">金额前不加符号</tspan>
+          </text>
+        </g>
+        <g id="Graphic_32">
+          <rect x="232.5" y="464.5" width="178" height="57" fill="white"/>
+          <rect x="232.5" y="464.5" width="178" height="57" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(237.5 483.776)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="8.704" y="15">yyyy-MM-dd HH:mm</tspan>
+          </text>
+        </g>
+        <g id="Graphic_31">
+          <rect x="861" y="464.5" width="109.5" height="57" fill="white"/>
+          <rect x="861" y="464.5" width="109.5" height="57" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(866 482)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="25.75" y="17">不展示</tspan>
+          </text>
+        </g>
+        <g id="Graphic_30">
+          <rect x="123" y="464.5" width="109.5" height="57" fill="white"/>
+          <rect x="123" y="464.5" width="109.5" height="57" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(128 482)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="33.75" y="17">冻结</tspan>
+          </text>
+        </g>
+        <g id="Graphic_29">
+          <rect x="861" y="410" width="109.5" height="54.5" fill="white"/>
+          <rect x="861" y="410" width="109.5" height="54.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(866 426.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="33.75" y="17">展示</tspan>
+          </text>
+        </g>
+        <g id="Graphic_28">
+          <rect x="410.5" y="410" width="238" height="54.5" fill="white"/>
+          <rect x="410.5" y="410" width="238" height="54.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(415.5 415.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="13.552" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="50.44" y="39">支出</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">金额前加</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">-</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">号</tspan>
+          </text>
+        </g>
+        <g id="Graphic_27">
+          <rect x="648.5" y="410" width="212.5" height="54.5" fill="white"/>
+          <rect x="648.5" y="410" width="212.5" height="54.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(653.5 426.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x=".802" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+          </text>
+        </g>
+        <g id="Graphic_26">
+          <rect x="123" y="410" width="109.5" height="54.5" fill="white"/>
+          <rect x="123" y="410" width="109.5" height="54.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(128 426.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="33.75" y="17">转出</tspan>
+          </text>
+        </g>
+        <g id="Graphic_25">
+          <rect x="232.5" y="410" width="178" height="54.5" fill="white"/>
+          <rect x="232.5" y="410" width="178" height="54.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(237.5 428.026)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="8.704" y="15">yyyy-MM-dd HH:mm</tspan>
+          </text>
+        </g>
+        <g id="Graphic_24">
+          <rect x="123" y="357.5" width="109.5" height="52.5" fill="white"/>
+          <rect x="123" y="357.5" width="109.5" height="52.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(128 372.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="33.75" y="17">消费</tspan>
+          </text>
+        </g>
+        <g id="Graphic_23">
+          <rect x="232.5" y="357.5" width="178" height="52.5" fill="white"/>
+          <rect x="232.5" y="357.5" width="178" height="52.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(237.5 374.526)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="8.704" y="15">yyyy-MM-dd HH:mm</tspan>
+          </text>
+        </g>
+        <g id="Graphic_22">
+          <rect x="861" y="357.5" width="109.5" height="52.5" fill="white"/>
+          <rect x="861" y="357.5" width="109.5" height="52.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(866 372.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="25.75" y="17">不展示</tspan>
+          </text>
+        </g>
+        <g id="Graphic_21">
+          <rect x="410.5" y="357.5" width="238" height="52.5" fill="white"/>
+          <rect x="410.5" y="357.5" width="238" height="52.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(415.5 361.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="13.552" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="50.44" y="39">支出</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">金额前加</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">-</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">号</tspan>
+          </text>
+        </g>
+        <g id="Graphic_20">
+          <rect x="648.5" y="357.5" width="212.5" height="52.5" fill="white"/>
+          <rect x="648.5" y="357.5" width="212.5" height="52.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(653.5 372.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x=".802" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+          </text>
+        </g>
+        <g id="Graphic_19">
+          <rect x="410.5" y="309" width="238" height="48.5" fill="white"/>
+          <rect x="410.5" y="309" width="238" height="48.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(415.5 311.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="13.552" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="48.752" y="39">收入</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">金额前加</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">+</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">号</tspan>
+          </text>
+        </g>
+        <g id="Graphic_18">
+          <rect x="861" y="309" width="109.5" height="48.5" fill="white"/>
+          <rect x="861" y="309" width="109.5" height="48.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(866 322.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="25.75" y="17">不展示</tspan>
+          </text>
+        </g>
+        <g id="Graphic_17">
+          <rect x="648.5" y="309" width="212.5" height="48.5" fill="white"/>
+          <rect x="648.5" y="309" width="212.5" height="48.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(653.5 322.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x=".802" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+          </text>
+        </g>
+        <g id="Graphic_16">
+          <rect x="123" y="309" width="109.5" height="48.5" fill="white"/>
+          <rect x="123" y="309" width="109.5" height="48.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(128 322.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="33.75" y="17">收益</tspan>
+          </text>
+        </g>
+        <g id="Graphic_15">
+          <rect x="232.5" y="309" width="178" height="48.5" fill="white"/>
+          <rect x="232.5" y="309" width="178" height="48.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(237.5 324.026)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="38.352" y="15">yyyy-MM-dd</tspan>
+          </text>
+        </g>
+        <g id="Graphic_14">
+          <rect x="410.5" y="255" width="238" height="54" fill="white"/>
+          <rect x="410.5" y="255" width="238" height="54" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(415.5 260)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="13.552" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="48.752" y="39">收入</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">金额前加</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="39">+</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="39">号</tspan>
+          </text>
+        </g>
+        <g id="Graphic_13">
+          <rect x="861" y="255" width="109.5" height="54" fill="white"/>
+          <rect x="861" y="255" width="109.5" height="54" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(866 271)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="33.75" y="17">展示</tspan>
+          </text>
+        </g>
+        <g id="Graphic_12">
+          <rect x="648.5" y="255" width="212.5" height="54" fill="white"/>
+          <rect x="648.5" y="255" width="212.5" height="54" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(653.5 271)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x=".802" y="17">按千分位展示</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">, </tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">保留两位小数</tspan>
+          </text>
+        </g>
+        <g id="Graphic_11">
+          <rect x="123" y="255" width="109.5" height="54" fill="white"/>
+          <rect x="123" y="255" width="109.5" height="54" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(128 271)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="33.75" y="17">转入</tspan>
+          </text>
+        </g>
+        <g id="Graphic_10">
+          <rect x="232.5" y="255" width="178" height="54" fill="white"/>
+          <rect x="232.5" y="255" width="178" height="54" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(237.5 272.776)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="8.704" y="15">yyyy-MM-dd HH:mm</tspan>
+          </text>
+        </g>
+        <g id="Graphic_9">
+          <rect x="861" y="217" width="109.5" height="38" fill="#dadada"/>
+          <rect x="861" y="217" width="109.5" height="38" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(866 225)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="1.75" y="17">明细详情按钮</tspan>
+          </text>
+        </g>
+        <g id="Graphic_8">
+          <rect x="648.5" y="217" width="212.5" height="38" fill="#dadada"/>
+          <rect x="648.5" y="217" width="212.5" height="38" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(653.5 225)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="53.25" y="17">明细交易余额</tspan>
+          </text>
+        </g>
+        <g id="Graphic_7">
+          <rect x="410.5" y="217" width="238" height="38" fill="#dadada"/>
+          <rect x="410.5" y="217" width="238" height="38" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(415.5 225)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="66" y="17">明细记录金额</tspan>
+          </text>
+        </g>
+        <g id="Graphic_6">
+          <rect x="232.5" y="217" width="178" height="38" fill="#dadada"/>
+          <rect x="232.5" y="217" width="178" height="38" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(237.5 225)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="20" y="17">明细发生时间格式</tspan>
+          </text>
+        </g>
+        <g id="Graphic_2">
+          <rect x="123" y="217" width="109.5" height="38" fill="#dadada"/>
+          <rect x="123" y="217" width="109.5" height="38" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(128 225)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="17.75" y="17">明细类别</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_35">
+        <text transform="translate(417.854 526.5)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="6252776e-19" y="17">表</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">2  </tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">余额宝各类别子项元素展示规则</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

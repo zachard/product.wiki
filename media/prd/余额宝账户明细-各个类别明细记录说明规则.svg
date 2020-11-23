@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns:xl="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="195 237 643 330" width="643" height="330">
+  <defs>
+    <font-face font-family="PingFang SC" font-size="16" panose-1="2 11 4 0 0 0 0 0 0 0" units-per-em="1000" underline-position="-150" underline-thickness="58" slope="0" x-height="600" cap-height="860" ascent="1060.0021" descent="-340.0007" font-weight="400">
+      <font-face-src>
+        <font-face-name name="PingFangSC-Regular"/>
+      </font-face-src>
+    </font-face>
+    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+      <font-face-src>
+        <font-face-name name="HelveticaNeue"/>
+      </font-face-src>
+    </font-face>
+  </defs>
+  <metadata> Produced by OmniGraffle 7.16 
+    <dc:date>2020-07-20 14:15:52 +0000</dc:date>
+  </metadata>
+  <g id="Canvas_1" stroke-opacity="1" stroke-dasharray="none" fill="none" stroke="none" fill-opacity="1">
+    <title>Canvas 1</title>
+    <rect fill="white" x="195" y="237" width="643" height="330"/>
+    <g id="Canvas_1: Layer 1">
+      <title>Layer 1</title>
+      <g id="Group_3">
+        <g id="Graphic_14">
+          <rect x="318.5" y="490.5" width="510" height="39.5" fill="white"/>
+          <rect x="318.5" y="490.5" width="510" height="39.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(323.5 499.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="138" y="17">余额宝金额被冻结时的备注说明</tspan>
+          </text>
+        </g>
+        <g id="Graphic_13">
+          <rect x="204.5" y="490.5" width="114" height="39.5" fill="white"/>
+          <rect x="204.5" y="490.5" width="114" height="39.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(209.5 499.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="36" y="17">冻结</tspan>
+          </text>
+        </g>
+        <g id="Graphic_12">
+          <rect x="204.5" y="435.5" width="114" height="55" fill="white"/>
+          <rect x="204.5" y="435.5" width="114" height="55" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(209.5 452)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="36" y="17">转出</tspan>
+          </text>
+        </g>
+        <g id="Graphic_11">
+          <rect x="318.5" y="435.5" width="510" height="55" fill="white"/>
+          <rect x="318.5" y="435.5" width="510" height="55" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(323.5 441)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="4.448" y="17">余额宝转出金额时系统生成的转出说明, 常见有: 转出到余额/转出到银</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="234" y="39">行卡</tspan>
+          </text>
+        </g>
+        <g id="Graphic_10">
+          <rect x="204.5" y="382" width="114" height="53.5" fill="white"/>
+          <rect x="204.5" y="382" width="114" height="53.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(209.5 397.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="36" y="17">消费</tspan>
+          </text>
+        </g>
+        <g id="Graphic_9">
+          <rect x="318.5" y="382" width="510" height="53.5" fill="white"/>
+          <rect x="318.5" y="382" width="510" height="53.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(323.5 386.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="5.304" y="17">格式为: 消费-[remark], [remark]为采取余额宝支付时相关支付渠道回</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="186" y="39">传的支付信息备注</tspan>
+          </text>
+        </g>
+        <g id="Graphic_8">
+          <rect x="204.5" y="342.5" width="114" height="39.5" fill="white"/>
+          <rect x="204.5" y="342.5" width="114" height="39.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(209.5 351.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="36" y="17">收益</tspan>
+          </text>
+        </g>
+        <g id="Graphic_7">
+          <rect x="318.5" y="342.5" width="510" height="39.5" fill="white"/>
+          <rect x="318.5" y="342.5" width="510" height="39.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(323.5 351.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="128.448" y="17">余额宝产生的收益, 说明即为: 收益</tspan>
+          </text>
+        </g>
+        <g id="Graphic_6">
+          <rect x="204.5" y="277" width="114" height="65.5" fill="white"/>
+          <rect x="204.5" y="277" width="114" height="65.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(209.5 298.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="36" y="17">转入</tspan>
+          </text>
+        </g>
+        <g id="Graphic_5">
+          <rect x="318.5" y="277" width="510" height="65.5" fill="white"/>
+          <rect x="318.5" y="277" width="510" height="65.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(323.5 287.75)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="4.448" y="17">金额转入余额宝时系统生成的转入说明, 常见有: 单次转入/余额自动转</tspan>
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="166" y="39">入/转账收款到余额宝等</tspan>
+          </text>
+        </g>
+        <g id="Graphic_4">
+          <rect x="318.5" y="237.5" width="510" height="39.5" fill="#dadada"/>
+          <rect x="318.5" y="237.5" width="510" height="39.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(323.5 246.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="202" y="17">明细记录说明</tspan>
+          </text>
+        </g>
+        <g id="Graphic_2">
+          <rect x="204.5" y="237.5" width="114" height="39.5" fill="#dadada"/>
+          <rect x="204.5" y="237.5" width="114" height="39.5" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+          <text transform="translate(209.5 246.25)" fill="black">
+            <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="20" y="17">明细类别</tspan>
+          </text>
+        </g>
+      </g>
+      <g id="Graphic_15">
+        <text transform="translate(389.828 540)" fill="black">
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" x="48316906e-20" y="17">表</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" y="17">1 </tspan>
+          <tspan font-family="PingFang SC" font-size="16" font-weight="400" fill="black" y="17">余额宝各类别明细记录说明规则</tspan>
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>
